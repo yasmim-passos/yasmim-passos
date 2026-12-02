@@ -34,6 +34,6 @@
 
 ## Where to Find Me
 
-- LinkedIn: https://www.linkedin.com/in/yasmim-passos-037676212/
+- LinkedIn: https://www.linkedin.com/in/yasmimmpassos/
 - Portfolio: https://yasmim-passos.github.io/
 - Email: passosyasmim08@gmail.com
